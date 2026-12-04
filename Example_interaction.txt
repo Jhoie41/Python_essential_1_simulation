@@ -1,0 +1,94 @@
+
+----- Contact Book Application -----
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 1
+Enter contact name: Gideon
+Enter phone number: 44367988
+Contact Gideon added successfully!
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 1
+Enter contact name: Mary
+Enter phone number: 44377666
+Contact Mary added successfully!
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 1
+Enter contact name: Mary
+This contact already exists!
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 2
+
+--- All Contacts ---
+Name: Gideon | Phone: 44367988
+Name: Mary | Phone: 44377666
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 3
+Enter name to search: gi
+Name: Gideon | Phone: 44367988
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 4
+Enter the name of the contact to delete: ma
+Contact does not exist.
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 4
+Enter the name of the contact to delete: Mary
+Contact Mary deleted successfully!
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 5
+Thank you for using Contact Book. Goodbye!
+
+===== CONTACT BOOK MENU =====
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 6
+Invalid choice. Please enter a number between 1 and 5.
